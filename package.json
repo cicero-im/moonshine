@@ -92,7 +92,7 @@
     "vite-plugin-dts": "^4.3.0",
     "vite-plugin-dynamic-import": "^1.6.0",
     "vite-plugin-svgr": "^4.3.0",
-    "vitest": "^2.1.4",
+    "vitest": "^4.1.0",
     "eslint-plugin-storybook": "9.1.7",
     "@storybook/addon-docs": "^9.1.7"
   },
